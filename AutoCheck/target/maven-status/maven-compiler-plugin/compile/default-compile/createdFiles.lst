@@ -1,0 +1,11 @@
+br\com\autocheck\repository\CrudRepository.class
+br\com\autocheck\repository\OrdemServicoRepositor.class
+com\mycompany\autocheck\AutoCheck.class
+br\com\autocheck\domain\Cliente.class
+br\com\autocheck\repository\VeiculoRepository.class
+br\com\autocheck\domain\StatusOS.class
+br\com\autocheck\domain\Veiculo.class
+br\com\autocheck\service\OficinaService.class
+br\com\autocheck\repository\ClienteRepository.class
+br\com\autocheck\service\NegocioException.class
+br\com\autocheck\domain\OrdemServico.class
